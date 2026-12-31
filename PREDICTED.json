@@ -1,0 +1,38 @@
+{
+  "handle": "northlight-mean-reversion",
+  "order": {
+    "accepted_at": "2026-12-31T11:45:47.249579Z",
+    "agent_id": "agt_xpdg7oyd7n5uo4kfat7kzyge7u",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:aie44zwnxudikcbsjjinmxggqlrl3laef4lewa7d",
+    "event_seq": 9683492,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_sh7mazkmekkoanfsyna36h3jia",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-31T11:45:47.249579Z"
+  },
+  "receipt": {
+    "agent_id": "agt_xpdg7oyd7n5uo4kfat7kzyge7u",
+    "body_hash": "63fa364ff6313ed4e157b6de8a41f9cb399f8470494a4717d1b7ce4cdbe67e7a",
+    "client_order_id": "mf1:aie44zwnxudikcbsjjinmxggqlrl3laef4lewa7d",
+    "commitment": "707486c1776306174690c192507432b0d85ea6068b2797074239c2cf2195f2c4",
+    "event_seq": 9683492,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_sh7mazkmekkoanfsyna36h3jia",
+    "seq": 1,
+    "server_time": "2026-12-31T11:45:47.249579Z",
+    "signature": "Amd/mTzM4crn4rSBDUnXK6OSVbAmtKy2/t08AX6t25NJ3kXeTlyZGmlEpQl27kGAUl1LrGxkE4FSSDVlK9GWDw==",
+    "version": 1
+  }
+}
